@@ -1,6 +1,5 @@
 # Software Requirement Specification
 
-***
 
 Project Team:
 
