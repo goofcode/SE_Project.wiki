@@ -7,6 +7,3 @@ Project Team:
 * 한윤진, Project Manager
 * 한재현, Development Manager
 * 이동직, Requirements Analyst
-
-Document Author:
-이동직, Requirements Analyst
