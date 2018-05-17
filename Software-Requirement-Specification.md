@@ -146,7 +146,7 @@ NR2.1 file option
 
 NR2.2 User Interface
 >* mouse event , button clicked keyboard event 
-
+![](https://github.com/goofcode/SE_Project/blob/doc/doc/img/ui.png)
 ### Constraints
 >* All code development shall be done with the Java programming language.
 >* All testing shall be done using JUnit and EasyMock.
