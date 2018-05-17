@@ -1,6 +1,3 @@
-# Software Requirement Specification
-
-
 Project Team:
 
 * 지무근, Team Lead
