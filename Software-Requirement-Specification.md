@@ -156,7 +156,7 @@ NR2.2 User Interface
 ## **7. Requirement Dependency Traceability**
 ## **8. Development and Target Platforms**
 >* Any systems that support Java application
->d: IntelliJ IDEA
+>* IntelliJ IDEA
 
 ## **9. Project Glossary**
 >* UC: use case
