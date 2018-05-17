@@ -19,11 +19,11 @@ Project Team:
 SE_Project/doc/img/.png
 
 ## **5. Non-functional requirements**
-constraints
+ constra
 
-## **6. Requirement Dependency Traceability **
-## **7. Development and Target Platforms **
-## **8. Project Glossary **
-## **9. Document Revision History **
+## **6. Requirement Dependency Traceability**
+## **7. Development and Target Platforms**
+## **8. Project Glossary**
+## **9. Document Revision History**
 
 
