@@ -29,10 +29,10 @@ User pressed \<Edit\> button
 >* User can move focus to one of the two edit panels by clicking the panel. After that, user can edit, copy, paste, cut, find and select text. 
 
 2.3 Subflows  
->None
+>None.
 
 2.4 Alternative flows  
->None
+>None.
 
 
 ### UC3	Save 
@@ -58,7 +58,7 @@ User pressed \<Edit\> button
 >* Using “Longest Common Subsequence” algorithm, compares two loaded files on both sides line by line. [E1] Different lines are displayed with background color so that the differences between two files are easily recognizable. 
 
 4.3 Subflows  
->None
+>None.
 
 4.4 Alternative Flow
 >* [E1] If two files are exactly the same, show a message box that says “No different line found”
@@ -72,10 +72,10 @@ User pressed \<Edit\> button
 >* If user select colored section, it changes its background color showing that it has been selected. And either \<Copy to right\> button or \<Copy to left\> button clicked, merge selected section into designated side. Then, eliminate background color of merged section on both sides.
 
 5.3 Subflows  
->None
+>None.
 
 5.4 Alternative Flow  
->None
+>None.
 
 ## **4. Misuse cases**
 ### UC6  Pressing \<Edit\> button without loaded file
