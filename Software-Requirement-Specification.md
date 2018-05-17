@@ -94,10 +94,10 @@ User pressed \<Edit\> button
 
 ### UC7 Compare or Merge when files are not loaded on both sides
 7.1 Preconditions  
->one or no file is loaded
+>* one or no file is loaded
 
 7.2 Main Flow  
->User tries to compare or merge when files are not loaded on both sides [E1].
+>* User tries to compare or merge when files are not loaded on both sides [E1].
 
 7.3 Subflows  
 >None.
