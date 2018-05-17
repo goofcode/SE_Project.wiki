@@ -7,23 +7,23 @@
 ## **3. Use case descriptions**
 ### UC1 Load text file
 1.1 Precondition
->* User pushed <Load> button
+>* User pushed \<Load\> button
 
 1.2 Main Flow
->* When the <Load> button pressed, a file dialog that can select text file is opened. User can choose file what he or she wants to load. The content of selected file is displayed in edit panel. [S1] [S2]
+>* When the \<Load\> button pressed, a file dialog that can select text file is opened. User can choose file what he or she wants to load. The content of selected file is displayed in edit panel. [S1] [S2]
 
 1.3 Subflows
 >* [S1] If two files are opened from the file dialog at the same time, they are opened in the order in which they are selected. And two files are automatically compared [UC4].
 >* [S2] If files are loaded on both sides by loading current file, two files are automatically compared [UC4].
 
 1.4 Alternative Flows
->* [E1] When there already exists a loaded file on the side that user press <Load> button and the loaded file has been edited, ask user to save existing file [UC3] before loading new file.
+>* [E1] When there already exists a loaded file on the side that user press \<Load\> button and the loaded file has been edited, ask user to save existing file [UC3] before loading new file.
   
   
 ### UC2 Edit
 2.1 Preconditions
 >* At least one file is loaded on one of two edit panels
-User pressed <Edit> button
+User pressed \<Edit\> button
 
 2.2 Main Flow
 >* User can move focus to one of the two edit panels by clicking the panel. After that, user can edit, copy, paste, cut, find and select text. 
@@ -37,10 +37,10 @@ User pressed <Edit> button
 
 ### UC3	Save 
 3.1 Precondition
->* User pushed <Save> button
+>* User pushed \<Save\> button
 
 3.2 Main Flow
->* If the user presses the <Save> button, save the modified part of the loaded file. 
+>* If the user presses the \<Save\> button, save the modified part of the loaded file. 
 
 3.3 Subflows  
 >None.
@@ -52,7 +52,7 @@ User pressed <Edit> button
 ### UC4 Compare
 4.1 Precondition:
 >* Two files are loaded on both sides.
->* User pushed <Compare> button.
+>* User pushed \<Compare\> button.
   
 4.2 Main Flow
 >* Using “Longest Common Subsequence” algorithm, compares two loaded files on both sides line by line. [E1] Different lines are displayed with background color so that the differences between two files are easily recognizable. 
@@ -66,10 +66,10 @@ User pressed <Edit> button
 
 ### UC5	Merge
 5.1 Precondition
->* Two files are already compared by <Compare> button.
+>* Two files are already compared by \<Compare\> button.
 
 5.2 Main Flow
->* If user select colored section, it changes its background color showing that it has been selected. And either <Copy to right> button or <Copy to left> button clicked, merge selected section into designated side. Then, eliminate background color of merged section on both sides.
+>* If user select colored section, it changes its background color showing that it has been selected. And either \<Copy to right\> button or \<Copy to left\> button clicked, merge selected section into designated side. Then, eliminate background color of merged section on both sides.
 
 5.3 Subflows  
 >None
@@ -78,18 +78,18 @@ User pressed <Edit> button
 >None
 
 ## **4. Misuse cases**
-### UC6  Pressing <Edit> button without loaded file
+### UC6  Pressing \<Edit\> button without loaded file
 6.1 Preconditions  
 >* Any file is not loaded
 
 6.2 Main Flow  
->* User tries to edit by pressing <Edit> button without loaded file [E1].
+>* User tries to edit by pressing \<Edit\> button without loaded file [E1].
 
 6.3 Subflows  
 > None.
 
 6.4 Alternative Flows
->* [E1] If no file is loaded, disable <Edit> button to prevent from editing without file.
+>* [E1] If no file is loaded, disable \<Edit\> button to prevent from editing without file.
 
 
 ### UC7 Compare or Merge when files are not loaded on both sides
@@ -103,7 +103,7 @@ User pressed <Edit> button
 >None.
 
 7.4 Alternative Flows:
->* [E1] If files are not loaded on both sides, disable <Compare> and <Merge> buttons. User can compare or merge only if two files are loaded.
+>* [E1] If files are not loaded on both sides, disable \<Compare\> and \<Merge\> buttons. User can compare or merge only if two files are loaded.
 
 ### UC8 Merge before compare
 8.1 Preconditions  
@@ -155,8 +155,8 @@ NR2.2 User Interface
 
 ## **7. Requirement Dependency Traceability**
 ## **8. Development and Target Platforms**
->* Window 10 Operating system
->* IntelliJ IDEA
+>* Any systems that support Java application
+>d: IntelliJ IDEA
 
 ## **9. Project Glossary**
 ## **10. Document Revision History**
