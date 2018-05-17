@@ -159,6 +159,10 @@ NR2.2 User Interface
 >d: IntelliJ IDEA
 
 ## **9. Project Glossary**
+>* UC: use case
+>* NR: Non-function requiremnt
+>* LCS: Longest Common Sequence
+
 ## **10. Document Revision History**
 >* 2018/05/09: Generating document 
 >* 2018/05/12: Add categories and re-building
