@@ -3,7 +3,7 @@
  The goal of this project is to create SimpleMerge of which main functionality is to compare and merge the files. This program compares two files based on the LCS algorithm. This document describes the requirements of this program.
 
 ## **2. Use case diagrams**
-![alt text](https://github.com/goofcode/SE_Project/blob/doc/doc/img/usecase_diagram.jpg)
+![](https://github.com/goofcode/SE_Project/blob/doc/doc/img/usecase_diagram.jpg)
 ## **3. Use case descriptions**
 ### UC1 Load text file
 1.1 Precondition
@@ -154,6 +154,8 @@ NR2.2 User Interface
 >* test case must contain happy path & bad case
 
 ## **7. Requirement Dependency Traceability**
+![](https://github.com/goofcode/SE_Project/blob/doc/doc/img/requirement_dependency_table.png)
+
 ## **8. Development and Target Platforms**
 >* Any systems that support Java application
 >* IntelliJ IDEA
