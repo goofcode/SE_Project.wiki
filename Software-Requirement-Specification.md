@@ -86,7 +86,7 @@ User pressed <Edit> button
 >* User tries to edit by pressing <Edit> button without loaded file [E1].
 
 6.3 Subflows  
->* None.
+> None.
 
 6.4 Alternative Flows
 >* [E1] If no file is loaded, disable <Edit> button to prevent from editing without file.
